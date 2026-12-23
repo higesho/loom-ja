@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOOM 日本語化パッチ — LOOM 日本語化プロジェクト</title>
+<meta name="description" content="LucasArts の音楽アドベンチャー「LOOM」（ルーム）を日本語で遊べるようにする、非公式のファンメイドパッチ。Steam 版に対応。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="LOOM 日本語化パッチ">
+<meta property="og:description" content="LucasArts の音楽アドベンチャー「LOOM」（ルーム）を日本語で遊べるようにする、非公式のファンメイドパッチ。Steam 版に対応。">
+<meta property="og:url" content="https://higesho.github.io/loom-ja/">
+<meta property="og:image" content="https://higesho.github.io/loom-ja/img/title.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="jpn" id="jpn"><div class="jpn-band"><a class="jpn-home" href="https://higesho.github.io/ja/">日本語化プロジェクト</a></div></header>
+<script src="https://higesho.github.io/ja/nav.js"></script>
+
+<main class="band">
+<section class="hero">
+<p class="sub">LOOM（1990年）</p>
+<h1>LOOM 日本語化パッチ</h1>
+<p class="tag">Steam 版の「LOOM」（ルーム、CD 音声版）を日本語で遊べるようにする、非公式のファンメイドパッチです。
+台詞、物の名前、難易度の選択、セーブとロードの画面、各種の案内、クレジットを日本語にし、
+元は声だけだった冒頭の語りにも日本語の字幕を付けました。声は英語のままです。
+ゲームのフォルダにファイルを置くだけで日本語になり、消せば英語に戻ります。</p>
+<p><a class="dl" href="https://github.com/higesho/loom-ja/releases/tag/loom-v1.0">ダウンロード（GitHub）</a></p>
+</section>
+
+<div class="text">
+<h2>どんなゲーム？</h2>
+<p>LOOM は、LucasArts（当時の Lucasfilm Games）が作ったアドベンチャーゲームです。</p>
+<p>ギルドが世界を分け合う時代。織工ギルドの少年ボビン・スレッドベアは、十七歳の誕生日の朝、長老たちに呼び出されます。
+ところが長老たちは白鳥に姿を変えて飛び去り、ボビンは一人、島に残されてしまいます。</p>
+<p>持ち物も、命令の言葉もありません。ボビンが使うのは、長老の糸巻き棒だけ。
+四つの音をつなげた「調べ」を紡ぐと、物を開いたり、色を染めたり、眠らせたりできます。
+調べは耳と目で覚え、逆から紡ぐと反対の働きをするものもあります。音楽はチャイコフスキーの「白鳥の湖」です。</p>
+</div>
+
+<h2>画面</h2>
+<div class="shots">
+  <figure><img src="img/title.png" alt="LOOM の題名の画面" loading="lazy"><figcaption>題名</figcaption></figure>
+  <figure><img src="img/nymph.png" alt="使いの精がボビンに話しかける場面" loading="lazy"><figcaption>使いの精</figcaption></figure>
+  <figure><img src="img/council.png" alt="大織機の前で長老たちが話し合う場面" loading="lazy"><figcaption>長老たちの会議</figcaption></figure>
+  <figure><img src="img/leaf.png" alt="葉を選んで名前が出た場面" loading="lazy"><figcaption>物の名前</figcaption></figure>
+  <figure><img src="img/skill.png" alt="難易度を選ぶ画面" loading="lazy"><figcaption>難易度の選択</figcaption></figure>
+  <figure><img src="img/save.png" alt="セーブの画面" loading="lazy"><figcaption>セーブ</figcaption></figure>
+</div>
+
+<div class="text">
+<h2>入れ方</h2>
+<ol>
+<li>ダウンロードした <code>LOOM_JP.zip</code> を展開します。</li>
+<li>中の <code>winmm.dll</code> と <code>LOOM_JP</code> フォルダを、ゲームのフォルダ（<code>Loom.exe</code> があるフォルダ）にコピーします。Steam のライブラリで LOOM を右クリックし、「管理」→「ローカルファイルを閲覧」を選ぶと、ゲームのフォルダが開きます。</li>
+<li>いつもどおり Steam から起動します。</li>
+</ol>
+<p>ゲームのファイルは書き換えません。</p>
+
+<h2>外し方</h2>
+<p>置いた <code>winmm.dll</code> と <code>LOOM_JP</code> フォルダを消します。英語に戻ります。
+セーブデータは英語版と共通です。</p>
+
+<h2>遊ぶときの注意</h2>
+<ul>
+<li>英語版は初めのうち台詞の文字が出ない設定ですが、日本語版では初めから文字が出ます。F9 キーで、表示と非表示を切り替えられます。</li>
+<li>難易度は「れんしゅう」（Practice）、「ふつう」（Standard）、「たつじん」（Expert）です。ダブルクリックで選びます。</li>
+<li>糸巻き棒の下に出る音の名前（c d e f g a b C）は、英語版と同じ表記です。</li>
+<li>F5 でセーブとロード、F8 で最初からやり直し、スペースキーで一時停止です。「(Y / N)」と出たときは、Y キーか N キーで答えます。</li>
+<li>セーブの名前は半角の英数字で入力してください。</li>
+<li>訳文は <code>LOOM_JP</code> フォルダの <code>text.txt</code>（UTF-8）にあります。直すと、次に起動したときから反映されます。</li>
+<li>確かめたのは Steam 版です。GOG 版など、ほかの版では確認していません。パッチは必要な場所を起動のたびに探し、見つからない場合は何もせず、英語のまま動きます。</li>
+</ul>
+
+<h2>更新の記録</h2>
+<ul>
+<li>v1.0（2026-12-23）: 最初の公開。</li>
+</ul>
+
+<h2>ご意見・誤訳の報告</h2>
+<p>誤訳や不自然な訳に気づいたら、<a href="https://github.com/higesho/loom-ja/issues">GitHub の Issues</a> で教えてください。</p>
+
+<h2>クレジット</h2>
+<ul>
+<li>このパッチの使用は自己責任でお願いします。</li>
+<li>日本語の文字は、東雲フォント 12 ドット（古川泰之 / efont、パブリックドメイン）です。</li>
+<li>フックには MinHook（Copyright (C) 2009-2017 Tsuda Kageyu、BSD 2-Clause License）を使っています。</li>
+<li>配布物に原作のプログラムやデータは入っていません。</li>
+</ul>
+</div>
+</main>
+
+<footer class="foot"><div class="band">
+  <p>非公式のファン翻訳です。開発元・販売元とは関係ありません。</p>
+  <p>LOOM は LucasArts の作品です。ゲームの画像・文章の権利は原作の権利者にあります。</p>
+</div></footer>
+</body>
+</html>
